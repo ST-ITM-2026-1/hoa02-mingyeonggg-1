@@ -1,0 +1,283 @@
+html{
+    overflow-y: scroll;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    
+}
+
+header ul{
+    padding: 0;
+
+}
+
+.menu a{
+    display: flex;
+    align-items: center;
+    height: 100%;
+    font-size: 0.85rem;
+    text-decoration: none;
+    color: black;
+    padding: 10px 10px;
+}
+.menu li {
+    height: 100%;
+
+}
+
+.menu{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+
+.nav a:hover{
+    background-color:  rgba(252, 253, 253, 0.848);
+    color: rgba(169, 214, 240, 0.684)
+}
+
+.nav {
+    /* background-color: rgb(235, 245, 246); */
+    background-color: rgba(240, 248, 248, 0.7);
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    /* font-weight: bold; */
+}
+
+
+#title {
+    text-shadow: 1px 1px 10px rgb(239, 242, 243);
+    color: rgb(0, 0, 0);
+    margin-bottom: 5px;
+
+}
+
+#projects {
+    display: flex;
+    flex-direction: row;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #c6d7e7; 
+    
+    background-image: 
+        linear-gradient(rgba(0,0,0,0.1) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0,0,0,0.1) 1px, transparent 1px);
+    background-size: 20px 20px; 
+    
+    background-attachment: fixed;
+}
+
+main h1{
+    display: flex;
+    margin-bottom: 30px;
+    font-family: 'Playfair Display', serif;
+    font-weight: 900;
+    font-size: 3rem;
+    margin-top: -20px;
+    
+}
+
+
+img{
+    max-width: 100%;
+    height: auto; /*?*/
+    margin: 0;
+    padding: 0;
+}
+
+#selfie {
+    margin-top: 17px;
+    margin-bottom: 30px;
+    width: 250px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    border-radius: 15px;
+}
+
+.project-photo {
+    max-width: 80%;
+    width: 300px;
+
+}
+
+
+main section ul{
+    list-style: none;
+    padding: 0;
+}
+
+
+
+main {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 40px;
+    gap: 20px;
+}
+
+main section {
+    background-color: rgba(240, 248, 248,0.7);
+    padding: 30px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 800px;
+}
+
+section h3{
+    margin-top: 10px;
+}
+
+
+
+#message form{
+    display: flex;
+    flex-direction: column;
+    padding: 20px 20px;
+
+}
+
+#message form textarea{
+    border-radius: 5px;
+    height: 100px;
+    min-height:70px;
+    
+}
+
+#message form input{
+    border-radius: 5px;
+}
+
+#message form button{
+    background-color: #c6d7e7;
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+    font-weight: bold;
+    padding: 12px;
+    align-self: flex-end;
+    padding: 10px 25px;
+}
+
+#message form button:hover{
+    background-color: cadetblue;
+}
+
+#projects {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 40px;
+    max-width: 1200px;
+    align-items: stretch;
+    width: 90%;
+    margin: 0 auto;
+    justify-content: center;
+}
+
+#projects #title {
+    grid-column: 1 / -1; 
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 40px;
+    display: block; 
+    width: 100%;
+}
+
+#projects section {
+    background-color: rgba(240, 248, 248,0.7);
+    padding: 25px;
+    border-radius: 15px;
+    width: 100%; 
+    height: 100%;
+    min-height: 300px; 
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+#projects h3 {
+    margin-top: 3px;
+    margin-bottom: 3px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    padding: 3px;
+    margin-left: 5px;
+
+}
+
+#projects h5 {
+    margin-top: 3px;
+    margin-bottom: 3px;
+    color: #4b4f53ee;
+    text-align: center;
+}
+
+#projects a {
+    color: #9aa5af;
+}
+
+@media (max-width: 768px) {
+    #projects {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 30px;
+    }
+
+    #projects #title {
+        font-size: 2.2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    #projects {
+        grid-template-columns: 1fr;
+        padding: 20px;
+
+    }
+
+    #projects #title {
+        font-size: 1.8rem;
+    }
+}
+
+@media (max-width: 768px) {
+    #title {
+        font-size: 2.2rem;
+        text-align: center;
+    }
+
+    main {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    #title {
+        font-size: 1.8rem;
+    }
+}
+
+
+footer {
+    text-align: center;
+    font-size: 0.8rem;
+}
