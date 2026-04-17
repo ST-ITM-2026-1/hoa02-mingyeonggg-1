@@ -282,6 +282,19 @@ footer {
     font-size: 0.8rem;
 }
 
+:root {
+    --bg-color: #c6d7e7;
+    --grid-color: rgba(0,0,0,0.1);
+    --section-bg: rgba(240, 248, 248, 0.7);
+    --nav-bg: rgba(240, 248, 248, 0.7);
+    --text-color: #000000;
+    --sub-text-color: #4b4f53ee;
+    --link-color: #9aa5af;
+    --project-h3-bg: rgb(255, 255, 255);
+    --btn-bg: #c6d7e7;
+    --title-shadow: rgb(239, 242, 243);
+}
+
 body.dark {
     --bg-color: #1a1e2e;
     --grid-color: rgba(255,255,255,0.05);
