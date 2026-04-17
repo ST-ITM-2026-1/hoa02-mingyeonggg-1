@@ -294,3 +294,52 @@ body.dark {
     --btn-bg: #3a4a6b;
     --title-shadow: rgba(100, 150, 200, 0.3);
 }
+
+body {
+    background-color: var(--bg-color);
+    background-image: 
+        linear-gradient(var(--grid-color) 1px, transparent 1px),
+        linear-gradient(90deg, var(--grid-color) 1px, transparent 1px);
+    background-size: 20px 20px;
+    background-attachment: fixed;
+    color: var(--text-color);
+}
+
+.nav {
+    background-color: var(--nav-bg);
+}
+
+
+.menu a {
+    color: var(--text-color);
+}
+
+main section {
+    background-color: var(--section-bg);
+}
+
+#projects section {
+    background-color: var(--section-bg);
+}
+
+#projects h3 {
+    background-color: var(--project-h3-bg);
+}
+
+#projects h5 {
+    color: var(--sub-text-color);
+}
+
+#projects a {
+    color: var(--link-color);
+}
+
+
+#message form button {
+    background-color: var(--btn-bg);
+}
+
+#title {
+    text-shadow: 1px 1px 10px var(--title-shadow);
+    color: var(--text-color);
+}
