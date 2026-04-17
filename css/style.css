@@ -281,3 +281,78 @@ footer {
     text-align: center;
     font-size: 0.8rem;
 }
+
+:root {
+    --bg-color: #c6d7e7;
+    --grid-color: rgba(0,0,0,0.1);
+    --section-bg: rgba(240, 248, 248, 0.7);
+    --nav-bg: rgba(240, 248, 248, 0.7);
+    --text-color: #000000;
+    --sub-text-color: #4b4f53ee;
+    --link-color: #9aa5af;
+    --project-h3-bg: rgb(255, 255, 255);
+    --btn-bg: #c6d7e7;
+    --title-shadow: rgb(239, 242, 243);
+}
+
+body.dark {
+    --bg-color: #1a1e2e;
+    --grid-color: rgba(243, 244, 247, 0.05);
+    --section-bg: rgba(157, 161, 176, 0.85);
+    --nav-bg: rgba(225, 248, 248, 0.7);
+    --text-color: #e0e6f0;
+    --sub-text-color: #9aa5af;
+    --link-color: #7eb3d4;
+    --project-h3-bg: rgba(157, 161, 176, 0.679);
+    --btn-bg: #3a4a6b;
+    --title-shadow: rgba(100, 150, 200, 0.3);
+}
+
+body {
+    background-color: var(--bg-color);
+    background-image: 
+        linear-gradient(var(--grid-color) 1px, transparent 1px),
+        linear-gradient(90deg, var(--grid-color) 1px, transparent 1px);
+    background-size: 20px 20px;
+    background-attachment: fixed;
+    color: var(--text-color);
+}
+
+.nav {
+    background-color: var(--nav-bg);
+}
+
+
+.menu a {
+    color: var(--text-color);
+}
+
+main section {
+    background-color: var(--section-bg);
+}
+
+#projects section {
+    background-color: var(--section-bg);
+}
+
+#projects h3 {
+    background-color: var(--project-h3-bg);
+}
+
+#projects h5 {
+    color: var(--sub-text-color);
+}
+
+#projects a {
+    color: var(--link-color);
+}
+
+
+#message form button {
+    background-color: var(--btn-bg);
+}
+
+#title {
+    text-shadow: 1px 1px 10px var(--title-shadow);
+    color: var(--text-color);
+}
