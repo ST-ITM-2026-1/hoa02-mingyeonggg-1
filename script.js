@@ -32,3 +32,24 @@ async function fetchGithubProfile() {
         document.getElementById('profile-info').innerHTML = '<p>Failed to load profile.</p>';
     }
 }
+
+async function fetchGithubRepos() {
+    try {
+        const response = await fetch('https://api.github.com/users/mingyeonggg/repos');
+        const repos = await response.json();
+
+        const repoList = document.getElementById('repo-list');
+        repos.forEach(repo => {
+            repoList.innerHTML += `
+                <div class="repo-card">
+                    <h4><a href="${repo.html_url}" target="_blank">${repo.name}</a></h4>
+                    <p>${repo.description || 'No description'}</p>
+                    <p>${repo.language || 'Unknown'}</p>
+                    <p>Stars: ${repo.stargazers_count} / Forks: ${repo.forks_count}</p>
+                </div>
+            `;
+        });
+    } catch (error) {
+        document.getElementById('repo-list').innerHTML = '<p>Failed to load repositories.</p>';
+    }
+}
