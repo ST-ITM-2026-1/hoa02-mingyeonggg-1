@@ -356,3 +356,8 @@ main section {
     text-shadow: 1px 1px 10px var(--title-shadow);
     color: var(--text-color);
 }
+
+#github-avatar {
+    width: 140px;
+    border-radius: 50%;
+}
