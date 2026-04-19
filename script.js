@@ -53,3 +53,8 @@ async function fetchGithubRepos() {
         document.getElementById('repo-list').innerHTML = '<p>Failed to load repositories.</p>';
     }
 }
+
+if (document.getElementById('github-profile')) {
+    fetchGithubProfile();
+    fetchGithubRepos();
+}
