@@ -405,3 +405,50 @@ main section {
     margin: 4px 0;
     font-size: 0.85rem;
 }
+
+.repo-card a {
+    color: var(--text-color);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.repo-card a:hover {
+    text-decoration: underline;
+}
+#profile-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+}
+
+#github-avatar {
+    width: 120px;
+    border-radius: 50%;
+}
+
+#profile-details h2 {
+    margin: 0 0 8px 0;
+}
+
+#profile-details p {
+    margin: 0 0 10px 0;
+    font-size: 0.9rem;
+}
+
+#profile-details ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+#profile-details li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 0.9rem;
+}
