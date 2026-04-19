@@ -382,3 +382,26 @@ main section {
 .filter-btn:hover {
     background-color: var(--grid-color);
 }
+
+#repo-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 15px 0;
+}
+
+.repo-card {
+    background-color: var(--project-h3-bg);
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.repo-card h4 {
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.repo-card p {
+    margin: 4px 0;
+    font-size: 0.85rem;
+}
