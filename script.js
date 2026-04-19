@@ -58,3 +58,20 @@ if (document.getElementById('github-profile')) {
     fetchGithubProfile();
     fetchGithubRepos();
 }
+
+const filterBtns = document.querySelectorAll('.filter-btn');
+
+filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+        const filter = btn.dataset.filter;
+        const projects = document.querySelectorAll('#projects section');
+
+        projects.forEach(project => {
+            if (filter === 'all' || project.dataset.category === filter) {
+                project.style.display = 'flex';
+            } else {
+                project.style.display = 'none';
+            }
+        });
+    });
+});
