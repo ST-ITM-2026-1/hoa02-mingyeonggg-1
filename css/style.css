@@ -296,10 +296,10 @@ footer {
 }
 
 body.dark {
-    --bg-color: #1a1e2e;
+    --bg-color: #3b3f4f;
     --grid-color: rgba(243, 244, 247, 0.05);
     --section-bg: rgba(157, 161, 176, 0.85);
-    --nav-bg: rgba(245, 255, 255, 0.7);
+    --nav-bg: rgba(216, 226, 247, 0.61);
     --text-color: #e0e6f0;
     --sub-text-color: #9aa5af;
     --link-color: #7eb3d4;
@@ -360,4 +360,25 @@ main section {
 #github-avatar {
     width: 140px;
     border-radius: 50%;
+}
+
+#filter-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px;
+}
+
+.filter-btn {
+    background-color: var(--section-bg);
+    color: var(--text-color);
+    border: none;
+    border-radius: 20px;
+    padding: 8px 20px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.filter-btn:hover {
+    background-color: var(--grid-color);
 }
