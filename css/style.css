@@ -55,6 +55,7 @@ header ul{
     display: flex;
     justify-content: center;
     /* font-weight: bold; */
+    position: relative;
 }
 
 
@@ -463,4 +464,23 @@ main section {
     #repo-list {
         grid-template-columns: 1fr;
     }
+}
+
+#theme-toggle {
+    background-color: var(--section-bg);
+    color: var(--text-color);
+    border: none;
+    border-radius: 10%;
+    padding: 5px 8px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    white-space: nowrap;
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+#theme-toggle:hover {
+    background-color: var(--btn-bg);
 }
